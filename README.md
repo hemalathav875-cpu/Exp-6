@@ -25,7 +25,8 @@ To develop a Student Online Exam Registration System that allows students to reg
 
 
 ## CLASS DIAGRAM:
-<img width="676" height="707" alt="image" src="https://github.com/user-attachments/assets/f9a44de8-c1db-4114-b28f-62849bd46c89" />
+<img width="574" height="422" alt="image" src="https://github.com/user-attachments/assets/72354f18-1ea8-4d1c-91d6-3c1a40d60202" />
+
 
 ## SEQUENCE DIAGRAM:
 <img width="827" height="642" alt="Screenshot 2026-12-05 212311" src="https://github.com/user-attachments/assets/60572033-84cc-4163-821a-a48567353b77" />
