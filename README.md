@@ -1,7 +1,7 @@
 # Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
-## REGISTER NO:212225230125
-## NAME:KANCHANA P
-## DATE:03/12/26
+## REGISTER NO:212225230099
+## NAMEHEMALATHA V
+## DATE:05/12/26
 ## AIM:
 To develop a Student Online Exam Registration System that allows students to register for examinations easily through an online platform.
 
@@ -21,20 +21,24 @@ To develop a Student Online Exam Registration System that allows students to reg
 
 ##DIAGRAMS:
 ## USECASE DIAGRAM:
-<img width="667" height="455" alt="image" src="https://github.com/user-attachments/assets/cc6fc738-0d9e-4e5b-bdfa-4559d237d81b" />
+<img width="667" height="522" alt="image" src="https://github.com/user-attachments/assets/13c23223-4d67-4de9-928a-14cf31b334f6" />
+
 
 ## CLASS DIAGRAM:
 <img width="676" height="707" alt="image" src="https://github.com/user-attachments/assets/f9a44de8-c1db-4114-b28f-62849bd46c89" />
 
 ## SEQUENCE DIAGRAM:
-<img width="827" height="642" alt="image" src="https://github.com/user-attachments/assets/1bd841f4-5c42-40bf-8b8b-5297d6d3ffe3" />
+<img width="827" height="642" alt="Screenshot 2026-12-05 212311" src="https://github.com/user-attachments/assets/60572033-84cc-4163-821a-a48567353b77" />
+
 
 
 ## COMMUNICATION DIAGRAM:
+<img width="812" height="513" alt="Screenshot 2026-12-05 212215" src="https://github.com/user-attachments/assets/862d4e3f-a93c-4dbe-b631-b7affe996c6d" />
 
 
 ## ACTIVITY DIAGRAM:
-<img width="827" height="642" alt="Screenshot 2026-12-05 212311" src="https://github.com/user-attachments/assets/f588e2eb-e052-4691-a221-ede79b0becb2" />
+<img width="676" height="707" alt="Screenshot 2026-12-05 212119" src="https://github.com/user-attachments/assets/703493ae-deb9-4310-905b-7c8d51cbbf8d" />
+
 
 ## PACKAGE DIAGRAM:
 <img width="562" height="392" alt="image" src="https://github.com/user-attachments/assets/082bdbee-962a-4a84-b3b6-7fdc4456b01c" />
